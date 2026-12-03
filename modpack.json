@@ -73,6 +73,20 @@
       "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/Q0OwTB2u/Searchables-neoforge-1.21.11-1.0.4.jar",
       "cote": "joueur",
       "optionnel": "Controlling"
+    },
+    {
+      "nom": "Just Enough Items (JEI)",
+      "fichier": "jei-1.21.11-neoforge-27.48.0.106.jar",
+      "sha1": "7b4ba559af877d249153bb7fde8b5cf4d2d145ce",
+      "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/yntsg2fj/jei-1.21.11-neoforge-27.48.0.106.jar",
+      "cote": "joueur"
+    },
+    {
+      "nom": "MezzConfig",
+      "fichier": "mezz_config-1.21.11-neoforge-0.7.1-standalone.jar",
+      "sha1": "aa836576563873a02ff7aac5101a01c81e4b975b",
+      "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/IG2Y2UOs/mezz_config-1.21.11-neoforge-0.7.1-standalone.jar",
+      "cote": "les-deux"
     }
   ],
   "modsServeur": []
