@@ -3,51 +3,60 @@
     {
       "fichier": "king-0.1.0.jar",
       "sha1": "43ea95610a77258911d4faa45b09b9d6716411f9",
-      "url": "https://raw.githubusercontent.com/gwenndem/KingLauncher-releases/main/mods/king-0.1.0.jar"
+      "url": "https://raw.githubusercontent.com/gwenndem/KingLauncher-releases/main/mods/king-0.1.0.jar",
+      "cote": "les-deux"
     },
     {
       "nom": "Sodium",
       "fichier": "sodium-neoforge-0.8.14+mc1.21.11.jar",
       "sha1": "de0cd8d51567dc64ccce584ab43e59db6116679e",
-      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/sC6wj32u/sodium-neoforge-0.8.14%2Bmc1.21.11.jar"
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/sC6wj32u/sodium-neoforge-0.8.14%2Bmc1.21.11.jar",
+      "cote": "joueur"
     },
     {
       "nom": "Lithium",
       "fichier": "lithium-neoforge-0.21.4+mc1.21.11.jar",
       "sha1": "43a5f409c8c4b2f1dc1f894ca2bb12a16ae156fd",
-      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/M93zf1Gr/lithium-neoforge-0.21.4%2Bmc1.21.11.jar"
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/M93zf1Gr/lithium-neoforge-0.21.4%2Bmc1.21.11.jar",
+      "cote": "les-deux"
     },
     {
       "nom": "FerriteCore",
       "fichier": "ferritecore-8.2.0-neoforge.jar",
       "sha1": "900f0f673fef88784711ee952cbf1fe8be2480bd",
-      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/mLI5k2Gi/ferritecore-8.2.0-neoforge.jar"
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/mLI5k2Gi/ferritecore-8.2.0-neoforge.jar",
+      "cote": "les-deux"
     },
     {
       "nom": "EntityCulling",
       "fichier": "entityculling-neoforge-1.12.2-mc1.21.11.jar",
       "sha1": "007406a21872b36d70f3b072e406b323960637dc",
-      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/hBfQAlMs/entityculling-neoforge-1.12.2-mc1.21.11.jar"
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/hBfQAlMs/entityculling-neoforge-1.12.2-mc1.21.11.jar",
+      "cote": "joueur"
     },
     {
       "nom": "ImmediatelyFast",
       "fichier": "ImmediatelyFast-NeoForge-1.14.3+1.21.11.jar",
       "sha1": "a4e7fe10b619b366a7d354b829849807ad4958af",
-      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/jaBvDEKq/ImmediatelyFast-NeoForge-1.14.3%2B1.21.11.jar"
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/jaBvDEKq/ImmediatelyFast-NeoForge-1.14.3%2B1.21.11.jar",
+      "cote": "joueur"
     },
     {
       "nom": "ItemPhysic Lite",
       "optionnel": "itemphysic",
       "fichier": "ItemPhysicLite_NEOFORGE_v1.6.10_mc1.21.11.jar",
       "sha1": "b2bc5797d71076d9501a9758da8c2a6d9b454543",
-      "url": "https://cdn.modrinth.com/data/OuyCgP8t/versions/hhZ6dq3B/ItemPhysicLite_NEOFORGE_v1.6.10_mc1.21.11.jar"
+      "url": "https://cdn.modrinth.com/data/OuyCgP8t/versions/hhZ6dq3B/ItemPhysicLite_NEOFORGE_v1.6.10_mc1.21.11.jar",
+      "cote": "joueur"
     },
     {
       "nom": "CreativeCore",
       "optionnel": "itemphysic",
       "fichier": "CreativeCore_NEOFORGE_v2.14.10_mc1.21.11.jar",
       "sha1": "0cea022698535b30a4d7d98bd8920b900e3b8f02",
-      "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/yT7wW5Kc/CreativeCore_NEOFORGE_v2.14.10_mc1.21.11.jar"
+      "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/yT7wW5Kc/CreativeCore_NEOFORGE_v2.14.10_mc1.21.11.jar",
+      "cote": "les-deux"
     }
-  ]
+  ],
+  "modsServeur": []
 }
