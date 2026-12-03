@@ -57,6 +57,20 @@
       "sha1": "0cea022698535b30a4d7d98bd8920b900e3b8f02",
       "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/yT7wW5Kc/CreativeCore_NEOFORGE_v2.14.10_mc1.21.11.jar",
       "cote": "les-deux"
+    },
+    {
+      "nom": "Controlling",
+      "fichier": "Controlling-neoforge-1.21.11-29.0.1.jar",
+      "sha1": "fde59cf170b47e4c79d89e3d3d607a055224cb0b",
+      "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/hdMpvWkx/Controlling-neoforge-1.21.11-29.0.1.jar",
+      "cote": "joueur"
+    },
+    {
+      "nom": "Searchables",
+      "fichier": "Searchables-neoforge-1.21.11-1.0.4.jar",
+      "sha1": "5a178f4ace2b8e03a269e166f69d5de135bff22f",
+      "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/Q0OwTB2u/Searchables-neoforge-1.21.11-1.0.4.jar",
+      "cote": "joueur"
     }
   ],
   "modsServeur": []
