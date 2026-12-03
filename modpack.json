@@ -1,10 +1,11 @@
 {
   "mods": [
     {
-      "fichier": "king-0.1.0.jar",
-      "sha1": "43ea95610a77258911d4faa45b09b9d6716411f9",
-      "url": "https://raw.githubusercontent.com/gwenndem/KingLauncher-releases/main/mods/king-0.1.0.jar",
-      "cote": "les-deux"
+      "fichier": "king-0.2.0.jar",
+      "sha1": "de00b38b24c865b76c82ecb0a8b7d3e37972f225",
+      "url": "https://raw.githubusercontent.com/gwenndem/KingLauncher-releases/main/mods/king-0.2.0.jar",
+      "cote": "les-deux",
+      "nom": "king"
     },
     {
       "nom": "Sodium",
