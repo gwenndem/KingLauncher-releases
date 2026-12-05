@@ -1,9 +1,9 @@
 {
   "mods": [
     {
-      "fichier": "king-0.13.0.jar",
-      "sha1": "26eebf2f57a45bf8f9fabb10bba9608f2f17965a",
-      "url": "https://raw.githubusercontent.com/gwenndem/KingLauncher-releases/main/mods/king-0.13.0.jar",
+      "fichier": "king-0.14.0.jar",
+      "sha1": "5fd708e3dc7c8ac8d7604846399f859babd0b2f1",
+      "url": "https://raw.githubusercontent.com/gwenndem/KingLauncher-releases/main/mods/king-0.14.0.jar",
       "cote": "les-deux",
       "nom": "king"
     },
