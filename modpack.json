@@ -97,6 +97,14 @@
       "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/MH9ov9DW/appleskin-neoforge-mc1.21.11-3.0.8.jar",
       "cote": "joueur",
       "optionnel": "AppleSkin"
+    },
+    {
+      "nom": "Disable Fog",
+      "fichier": "disablefog-neoforge-1.21.11-2.2.0.jar",
+      "sha1": "1ed29f39e074ae8dfdd8bc4d04ae70d5a2afa6ea",
+      "url": "https://cdn.modrinth.com/data/PmLlAay9/versions/2bOI72Ae/disablefog-neoforge-1.21.11-2.2.0.jar",
+      "cote": "joueur",
+      "optionnel": "Disable Fog"
     }
   ],
   "modsServeur": []
